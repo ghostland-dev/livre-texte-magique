@@ -114,7 +114,7 @@ export const Navbar = ({ activeSection, onSectionChange, alertCount = 3 }: Navba
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" className="relative h-8 w-8 rounded-full">
                   <Avatar className="h-8 w-8">
-                    <AvatarImage src="/placeholder-avatar.jpg" alt="@user" />
+                    <AvatarImage src={import.meta.env.BASE_URL + "placeholder-avatar.jpg"} alt="@user" />
                     <AvatarFallback>JD</AvatarFallback>
                   </Avatar>
                 </Button>
